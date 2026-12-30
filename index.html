@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20260802-1" />
+  <link rel="stylesheet" href="styles.css?v=20261230" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -70,6 +70,7 @@
     ]
   }
   </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":["Bakery","CafeOrCoffeeShop"],"@id":"https://docefelicidade.pt/lojas/#alvaiazere","name":"Doce Felicidade","url":"https://docefelicidade.pt/lojas/#alvaiazere","address":{"@type":"PostalAddress","streetAddress":"Rua 15 de Maio, n.º 1","addressLocality":"Alvaiázere","postalCode":"3250-114","addressRegion":"Leiria","addressCountry":"PT"},"hasMap":"https://www.google.com/maps/search/?api=1&query=Rua%2015%20de%20Maio%201%2C%203250-114%20Alvai%C3%A1zere%2C%20Portugal"}</script>
 </head>
 <body>
 
@@ -359,23 +360,25 @@
       <div class="store__photo">
         <img src="imagens/exterior-loja.jpg" alt="Exterior real da loja Doce Felicidade em Cabaços" width="1600" height="1069" loading="lazy" />
       </div>
-      <div class="wrap store__card-wrap">
-        <address class="store-card">
-          <span class="eyebrow">A loja em Cabaços</span>
-          <h2>Venha visitar-<em>nos.</em></h2>
-          <p class="store-card__name">Doce Felicidade</p>
-          <p><strong>Rua dos Correios, n.º 32</strong><br />3250-359 Cabaços, Alvaiázere</p>
-          <div class="store-hours">
+<div class="wrap shop-pair">
+  <section class="store-card" id="cabacos" aria-label="Loja de Cabaços">
+    <span class="eyebrow">Loja 1</span>
+    <h2>Cabaços</h2>
+    <address><strong>Rua dos Correios, n.º 32</strong><br>3250-359 Cabaços, Alvaiázere</address>
+    <div class="store-hours">
             <p><strong>Terça a sábado</strong><br /><time datetime="07:30">07:30</time>–<time datetime="19:00">19:00</time></p>
             <p><strong>Domingo e segunda</strong><br /><time datetime="07:30">07:30</time>–<time datetime="13:00">13:00</time></p>
           </div>
-          <p><a href="tel:+351917979657">917 979 657</a><br /><a href="mailto:docefelicidade.2014@gmail.com">docefelicidade.2014@gmail.com</a></p>
-          <div class="store-card__actions">
-            <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&query=Rua%20dos%20Correios%2032%2C%203250-359%20Caba%C3%A7os%2C%20Alvai%C3%A1zere" target="_blank" rel="noopener">Abrir no Google Maps</a>
-            <a class="text-link" href="https://wa.me/351917979657?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Doce%20Felicidade%20e%20queria%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Falar connosco →</a>
-          </div>
-        </address>
-      </div>
+    <a class="btn btn--primary" aria-label="Abrir a loja de Cabaços no Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20dos%20Correios%2032%2C%203250-359%20Caba%C3%A7os%2C%20Alvai%C3%A1zere" target="_blank" rel="noopener">Abrir no Google Maps</a>
+  </section>
+  <section class="store-card" id="alvaiazere" aria-label="Loja de Alvaiázere">
+    <span class="eyebrow">Loja 2</span>
+    <h2>Alvaiázere</h2>
+    <address><strong>Rua 15 de Maio, n.º 1</strong><br>3250-114 Alvaiázere</address>
+    <p>Para confirmar o horário da pastelaria, <a class="text-link" href="https://wa.me/351917979657?text=Qual%20%C3%A9%20o%20hor%C3%A1rio%20da%20loja%20de%20Alvai%C3%A1zere%3F">fale connosco pelo WhatsApp</a>.</p>
+    <a class="btn btn--primary" aria-label="Abrir a loja de Alvaiázere no Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%2015%20de%20Maio%201%2C%203250-114%20Alvai%C3%A1zere%2C%20Portugal" target="_blank" rel="noopener">Abrir no Google Maps</a>
+  </section></div>
+  <div class="wrap shop-contacts"><a href="tel:+351917979657">917 979 657</a><a href="mailto:docefelicidade.2014@gmail.com">docefelicidade.2014@gmail.com</a><a class="text-link" href="https://wa.me/351917979657">Falar pelo WhatsApp →</a></div>
     </section>
   </main>
 
@@ -384,7 +387,7 @@
     <div class="wrap site-footer__grid">
       <div class="site-footer__brand">
         <img src="imagens/logo.png" alt="Doce Felicidade" width="640" height="453" />
-        <div><strong>Doce Felicidade</strong><span>Doçaria artesanal · Cabaços · desde 2014</span></div>
+        <div><strong>Doce Felicidade</strong><span>Doçaria artesanal · desde 2014</span></div>
       </div>
       <nav class="site-footer__links" aria-label="Rodapé">
       <a href="pastel-de-chicharo/">Pastel de chícharo</a>
@@ -402,7 +405,7 @@
     </div>
     <div class="wrap site-footer__bottom">
       <span>© 2014–<span id="year">2026</span> Doce Felicidade.</span>
-      <span>Rua dos Correios, 32 · Cabaços</span>
+      <a href="lojas/#moradas">Lojas em Cabaços e Alvaiázere</a>
     </div>
   </footer>
 
